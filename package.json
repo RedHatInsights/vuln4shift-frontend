@@ -60,7 +60,7 @@
     "@frsource/cypress-plugin-visual-regression-diff": "^3.3.1",
     "@patternfly/patternfly": "^6.3.1",
     "@redhat-cloud-services/eslint-config-redhat-cloud-services": "^2.0.12",
-    "@redhat-cloud-services/frontend-components-config": "^6.7.1",
+    "@redhat-cloud-services/frontend-components-config": "^6.14.29",
     "@redhat-cloud-services/tsc-transform-imports": "^1.0.24",
     "babel-plugin-formatjs": "^10.5.39",
     "babel-plugin-istanbul": "7.0.0",
